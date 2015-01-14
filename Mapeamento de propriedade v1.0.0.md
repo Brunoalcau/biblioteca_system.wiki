@@ -10,10 +10,11 @@
  2. descricao
  3. genero
  4. titulo
- 5. isbn(codigo onde o livro foi escrito) numerico
- 6. cdd
- 7. edicao (numerico)
- 8. numero de tombo
+ 5. sub-titulo
+ 6. isbn(codigo onde o livro foi escrito) numerico
+ 7. cdd
+ 8. edicao (numerico)
+ 9. numero de tombo
 
 ## Cadastro de revista 
  1. ano,
@@ -27,9 +28,11 @@
  2. genero do artigo
  3. descricao do artigo
  4. autor
-}
+
 
 ##Cadastro de Autor 
  1. sobreno 
  2. nome 
- 3. cutter(codigo de autor),
+ 3. cutter(codigo de autor)
+
+
