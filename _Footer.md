@@ -1,1 +1,1 @@
-Esse documento serve para orientação criação dos documentos que estaram sendo criados no couchdb
+Esse documento serve para orientar a criação de entidades.
