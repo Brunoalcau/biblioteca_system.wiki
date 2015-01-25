@@ -35,6 +35,7 @@
  13. Número do periódico
  14. Ano de publicação
  15. coleção
+ 16. local de publicação 
 
 ## Cadastro da coleção
  1. nome da coleção
