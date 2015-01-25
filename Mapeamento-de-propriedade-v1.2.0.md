@@ -19,6 +19,7 @@
  12. Cativa
  13. coleção
  14. local de publicação
+
 ## Cadastro do periodico 
  1. autor 
  2. descrição
