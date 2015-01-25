@@ -4,7 +4,7 @@
 ## Cadastro de pratileira 
  1.  Numero automatico
 
-## Cadastro do obra 
+## Cadastro do livro 
  1. autor 
  2. descricao
  3. genero
@@ -17,7 +17,29 @@
  10. palavra-chave
  11. editora
  12. Cativa
- 
+ 13. coleção
+
+## Cadastro do periodico 
+ 1. autor 
+ 2. descrição
+ 3. genero
+ 4. titulo
+ 5. sub-titulo
+ 6. issn(código onde o revista foi escrito) numerico
+ 7. cdd -- Verificar depois
+ 8. edição (numerico)
+ 9. numero de tombo (sistema gera o numero de tombo)
+ 10. palavra-chave
+ 11. editora
+ 12. Cativa
+ 13. Número do periódico
+ 14. Ano de publicação
+ 15. coleção
+
+## Cadastro da coleção
+ 1. nome da coleção
+ 2. Descrição
+
 ## Cadastro da editora
 	1. nome da editora
 
@@ -31,9 +53,9 @@
 ##Cadastro de artigo 
  1. a resista que esta o artigo
  2. palavra-chave
- 3. descricao do artigo
+ 3. descrição do artigo
  4. autor
-
+ 5. ano
 
 ##Cadastro de Autor 
  1. sobreno 
